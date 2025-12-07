@@ -1,0 +1,24 @@
+{
+  "configurations": [
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:Advent-of-Code}/2025",
+      "name": "Debug aoc2025-swift (2025)",
+      "target": "aoc2025-swift",
+      "configuration": "debug",
+      "preLaunchTask": "swift: Build Debug aoc2025-swift (2025)"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:Advent-of-Code}/2025",
+      "name": "Release aoc2025-swift (2025)",
+      "target": "aoc2025-swift",
+      "configuration": "release",
+      "preLaunchTask": "swift: Build Release aoc2025-swift (2025)"
+    }
+  ]
+}
