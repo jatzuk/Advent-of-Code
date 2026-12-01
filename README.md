@@ -17,6 +17,7 @@ Each year has its own directory (and most likely a different language):
 
 - **2024**: [Kotlin](./2024)
 - **2025**: [Swift](./2025)
+- **2026**: [Rust](./2026)
 
 ## ~~Stealing~~ Getting Started
 
